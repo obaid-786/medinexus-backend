@@ -1,0 +1,20 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+sqlalchemy-utils==0.41.2
+psycopg2-binary==2.9.9
+pydantic==2.9.2
+python-multipart==0.0.9
+reportlab==4.2.2
+cryptography==43.0.1
+redis==5.0.8
+
+# AI stack
+langgraph==0.2.35
+langchain==0.3.3
+langchain-core==0.3.10
+langchain-groq==0.2.0
+chromadb==0.4.24
+
+# Long-term memory (optional — app falls back to local memory if unavailable)
+mem0ai
